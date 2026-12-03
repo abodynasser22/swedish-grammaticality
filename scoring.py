@@ -17,7 +17,7 @@ def error_count_to_score(n_errors: int, n_sentences: int = 1) -> float:
 
     Must return a float in [0, 1] and must be non-increasing in `n_errors`.
     """
-     if n_errors <= 0:
+    if n_errors <= 0:
         return 0.95
     scores = {1: 0.40, 2: 0.22}
     return scores.get(n_errors, 0.10)
